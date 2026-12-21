@@ -1,0 +1,73 @@
+{
+  "source": "CMU",
+  "md5": "470235f96568f28f9ea0da62234ec857",
+  "target": "subject",
+  "split_by": "sessionIndex",
+  "sessions": {
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation": [
+      6
+    ],
+    "test": [
+      7,
+      8
+    ]
+  },
+  "shapes": {
+    "train": {
+      "Full": [
+        12750,
+        31
+      ],
+      "Reduced": [
+        12750,
+        21
+      ]
+    },
+    "validation": {
+      "Full": [
+        2550,
+        31
+      ],
+      "Reduced": [
+        2550,
+        21
+      ]
+    },
+    "test": {
+      "Full": [
+        5100,
+        31
+      ],
+      "Reduced": [
+        5100,
+        21
+      ]
+    }
+  },
+  "pairwise_intersections": {
+    "train/validation": {
+      "shared_records": 0,
+      "shared_sessions": 0
+    },
+    "train/test": {
+      "shared_records": 0,
+      "shared_sessions": 0
+    },
+    "validation/test": {
+      "shared_records": 0,
+      "shared_sessions": 0
+    }
+  },
+  "unique_records_covered": 20400,
+  "subjects_in_each_split": 51,
+  "metadata_excluded": true,
+  "canonical_column_order": true,
+  "raw_X_y_preserved": true
+}

@@ -1,0 +1,48 @@
+model,features,parameters,validation_f1_macro,train_fit_s
+LogisticRegression,Full,"{""C"": 0.1}",0.7853795014290919,1.0299988000188023
+LogisticRegression,Full,"{""C"": 1}",0.784835988200586,1.3377918000333011
+LogisticRegression,Full,"{""C"": 10}",0.7824925627886105,1.624927300028503
+KNN,Full,"{""n_neighbors"": 3, ""weights"": ""uniform""}",0.7996983619329839,0.014256400056183338
+KNN,Full,"{""n_neighbors"": 3, ""weights"": ""distance""}",0.8148553391990576,0.01345600001513958
+KNN,Full,"{""n_neighbors"": 5, ""weights"": ""uniform""}",0.8096781099998847,0.017279700026847422
+KNN,Full,"{""n_neighbors"": 5, ""weights"": ""distance""}",0.8199637240862165,0.014071399928070605
+KNN,Full,"{""n_neighbors"": 7, ""weights"": ""uniform""}",0.8101170768466807,0.013943600002676249
+KNN,Full,"{""n_neighbors"": 7, ""weights"": ""distance""}",0.8204337238168862,0.014314700034447014
+KNN,Full,"{""n_neighbors"": 11, ""weights"": ""uniform""}",0.8066893507067957,0.01386909990105778
+KNN,Full,"{""n_neighbors"": 11, ""weights"": ""distance""}",0.81400092278626,0.013785299961455166
+SVC,Full,"{""C"": 1, ""gamma"": ""scale""}",0.8466927005730644,1.3788460000650957
+SVC,Full,"{""C"": 1, ""gamma"": 0.01}",0.8235461909362989,1.2686074998928234
+SVC,Full,"{""C"": 10, ""gamma"": ""scale""}",0.8601596090700914,1.2094393000006676
+SVC,Full,"{""C"": 10, ""gamma"": 0.01}",0.8460111650879069,0.9451284999959171
+SVC,Full,"{""C"": 100, ""gamma"": ""scale""}",0.8594983608113345,1.2107220999896526
+SVC,Full,"{""C"": 100, ""gamma"": 0.01}",0.8468454639965236,1.1271190999541432
+RandomForest,Full,"{""max_depth"": null, ""n_estimators"": 100}",0.8972392516937553,1.61759930010885
+RandomForest,Full,"{""max_depth"": null, ""n_estimators"": 200}",0.904195700627555,3.046805299934931
+RandomForest,Full,"{""max_depth"": 15, ""n_estimators"": 100}",0.8825799354306837,1.3806940000504255
+RandomForest,Full,"{""max_depth"": 15, ""n_estimators"": 200}",0.8927236900498725,2.7009258000180125
+RandomForest,Full,"{""max_depth"": 30, ""n_estimators"": 100}",0.8975855762711562,1.5552606000564992
+RandomForest,Full,"{""max_depth"": 30, ""n_estimators"": 200}",0.9019422796160151,3.0352075999835506
+Dummy,Full,"{""strategy"": ""most_frequent""}",0.0007541478129713424,0.0032673999667167664
+LogisticRegression,Reduced,"{""C"": 0.1}",0.77850472579648,0.846526600071229
+LogisticRegression,Reduced,"{""C"": 1}",0.7837594157707207,1.267568500014022
+LogisticRegression,Reduced,"{""C"": 10}",0.7802365344814908,1.6925078999483958
+KNN,Reduced,"{""n_neighbors"": 3, ""weights"": ""uniform""}",0.7849499703181471,0.016028499929234385
+KNN,Reduced,"{""n_neighbors"": 3, ""weights"": ""distance""}",0.7967158333638716,0.013675900059752166
+KNN,Reduced,"{""n_neighbors"": 5, ""weights"": ""uniform""}",0.7965284831653128,0.012255099951289594
+KNN,Reduced,"{""n_neighbors"": 5, ""weights"": ""distance""}",0.8082569661849013,0.011793900048360229
+KNN,Reduced,"{""n_neighbors"": 7, ""weights"": ""uniform""}",0.7910223826764075,0.011742300004698336
+KNN,Reduced,"{""n_neighbors"": 7, ""weights"": ""distance""}",0.8021867285361091,0.012485099956393242
+KNN,Reduced,"{""n_neighbors"": 11, ""weights"": ""uniform""}",0.7880035479393767,0.01190009992569685
+KNN,Reduced,"{""n_neighbors"": 11, ""weights"": ""distance""}",0.7977526906089125,0.013186399941332638
+SVC,Reduced,"{""C"": 1, ""gamma"": ""scale""}",0.8365922778020005,1.1196093999315053
+SVC,Reduced,"{""C"": 1, ""gamma"": 0.01}",0.8081048382121943,1.1546070999465883
+SVC,Reduced,"{""C"": 10, ""gamma"": ""scale""}",0.8560971206410125,1.075417699990794
+SVC,Reduced,"{""C"": 10, ""gamma"": 0.01}",0.8263844533803065,0.7571753999218345
+SVC,Reduced,"{""C"": 100, ""gamma"": ""scale""}",0.8527546170147018,1.1109522000188008
+SVC,Reduced,"{""C"": 100, ""gamma"": 0.01}",0.8337073333117531,0.8423355999402702
+RandomForest,Reduced,"{""max_depth"": null, ""n_estimators"": 100}",0.8893739647789534,1.303408700041473
+RandomForest,Reduced,"{""max_depth"": null, ""n_estimators"": 200}",0.8989363823275442,2.567216300056316
+RandomForest,Reduced,"{""max_depth"": 15, ""n_estimators"": 100}",0.8817470179424386,1.197481399984099
+RandomForest,Reduced,"{""max_depth"": 15, ""n_estimators"": 200}",0.8893077812535364,2.2217206999193877
+RandomForest,Reduced,"{""max_depth"": 30, ""n_estimators"": 100}",0.8888923202894313,1.3012774999951944
+RandomForest,Reduced,"{""max_depth"": 30, ""n_estimators"": 200}",0.8998557764109992,2.4518521000863984

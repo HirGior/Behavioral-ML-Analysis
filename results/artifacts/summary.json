@@ -1,0 +1,89 @@
+{
+  "dataset_md5": "470235f96568f28f9ea0da62234ec857",
+  "threshold_sessions": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "quantile": 0.99,
+  "interpolation": "linear",
+  "flag_rule": "any H or DD strictly above its training P99",
+  "identity_atol_s": 0.00015,
+  "identity_checks": 204000,
+  "max_identity_error_s": 8.881784197001252e-16,
+  "long_dd_intervals": 1579,
+  "long_h_intervals": 2817,
+  "long_dd_median_s": 1.2982,
+  "totals": {
+    "dataset": "CMU",
+    "attempts": 20400,
+    "flagged": 2805,
+    "with_long_h": 1735,
+    "with_long_dd": 1221,
+    "with_overlap": 11065,
+    "negative_ud": 22118,
+    "identity_violations": 0,
+    "with_both": 151,
+    "flagged_pct": 13.75
+  },
+  "splits": [
+    {
+      "split": "train",
+      "attempts": 12750,
+      "flagged": 1785,
+      "with_long_h": 936,
+      "with_long_dd": 951,
+      "with_overlap": 6301,
+      "negative_ud": 11443,
+      "identity_violations": 0,
+      "with_both": 102,
+      "flagged_pct": 14.0
+    },
+    {
+      "split": "validation",
+      "attempts": 2550,
+      "flagged": 318,
+      "with_long_h": 235,
+      "with_long_dd": 99,
+      "with_overlap": 1572,
+      "negative_ud": 3379,
+      "identity_violations": 0,
+      "with_both": 16,
+      "flagged_pct": 12.470588235294118
+    },
+    {
+      "split": "test",
+      "attempts": 5100,
+      "flagged": 702,
+      "with_long_h": 564,
+      "with_long_dd": 171,
+      "with_overlap": 3192,
+      "negative_ud": 7296,
+      "identity_violations": 0,
+      "with_both": 33,
+      "flagged_pct": 13.764705882352942
+    }
+  ],
+  "test_groups": [
+    {
+      "flagged": false,
+      "attempts": 4398,
+      "subjects": 51,
+      "correct": 3806,
+      "accuracy": 0.865393360618463,
+      "macro_f1_all": 0.8469228392079011,
+      "macro_f1_present": 0.8469228392079011
+    },
+    {
+      "flagged": true,
+      "attempts": 702,
+      "subjects": 44,
+      "correct": 609,
+      "accuracy": 0.8675213675213675,
+      "macro_f1_all": 0.6389063864409092,
+      "macro_f1_present": 0.7405505842837812
+    }
+  ]
+}

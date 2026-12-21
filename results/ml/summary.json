@@ -1,0 +1,137 @@
+{
+  "dataset": "CMU",
+  "split_audit": {
+    "source": "CMU",
+    "md5": "470235f96568f28f9ea0da62234ec857",
+    "target": "subject",
+    "split_by": "sessionIndex",
+    "sessions": {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "validation": [
+        6
+      ],
+      "test": [
+        7,
+        8
+      ]
+    },
+    "shapes": {
+      "train": {
+        "Full": [
+          12750,
+          31
+        ],
+        "Reduced": [
+          12750,
+          21
+        ]
+      },
+      "validation": {
+        "Full": [
+          2550,
+          31
+        ],
+        "Reduced": [
+          2550,
+          21
+        ]
+      },
+      "test": {
+        "Full": [
+          5100,
+          31
+        ],
+        "Reduced": [
+          5100,
+          21
+        ]
+      }
+    },
+    "pairwise_intersections": {
+      "train/validation": {
+        "shared_records": 0,
+        "shared_sessions": 0
+      },
+      "train/test": {
+        "shared_records": 0,
+        "shared_sessions": 0
+      },
+      "validation/test": {
+        "shared_records": 0,
+        "shared_sessions": 0
+      }
+    },
+    "unique_records_covered": 20400,
+    "subjects_in_each_split": 51,
+    "metadata_excluded": true,
+    "canonical_column_order": true,
+    "raw_X_y_preserved": true
+  },
+  "seed": 42,
+  "selection_metric": "validation_f1_macro",
+  "validation_candidates": 46,
+  "baseline": "most_frequent",
+  "validation_winner": {
+    "model": "RandomForest",
+    "features": "Full",
+    "validation_f1_macro": 0.904195700627555,
+    "accuracy": 0.865686274509804,
+    "precision_macro": 0.8716944156678483,
+    "recall_macro": 0.8656862745098038,
+    "f1_macro": 0.8581610631771769,
+    "correct": 4415,
+    "incorrect": 685,
+    "fit_s": 12.348470999975689,
+    "predict_s": 0.2007125000236556,
+    "reload_match": true
+  },
+  "winner_parameters": {
+    "max_depth": null,
+    "n_estimators": 200
+  },
+  "reduced_minus_full": [
+    {
+      "model": "LogisticRegression",
+      "validation_f1_delta": -0.0016200856583711287,
+      "test_f1_delta": -0.0005827017586566008
+    },
+    {
+      "model": "KNN",
+      "validation_f1_delta": -0.012176757631984891,
+      "test_f1_delta": -0.017817877038665775
+    },
+    {
+      "model": "SVC",
+      "validation_f1_delta": -0.004062488429078859,
+      "test_f1_delta": -0.011790888122144905
+    },
+    {
+      "model": "RandomForest",
+      "validation_f1_delta": -0.004339924216555824,
+      "test_f1_delta": -0.006892774914186273
+    }
+  ],
+  "fastest_fit_main": {
+    "model": "KNN",
+    "features": "Reduced",
+    "fit_s": 0.015932100010104477
+  },
+  "fastest_predict_main": {
+    "model": "LogisticRegression",
+    "features": "Reduced",
+    "predict_s": 0.0027963999891653657
+  },
+  "reload_matches": 9,
+  "python": "3.11.9",
+  "scikit_learn": "1.9.1",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "joblib": "1.6.0",
+  "timing": "perf_counter; sequential, CPU, one thread at final fit and predict; one warm-up on first 32 development rows; one predict call for all 5100 test rows, including pipeline transforms"
+}

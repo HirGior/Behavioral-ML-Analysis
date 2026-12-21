@@ -1,0 +1,10 @@
+model,features,parameters,validation_f1_macro,train_fit_s,validation_winner
+LogisticRegression,Full,"{""C"": 0.1}",0.7853795014290919,1.0299988000188023,False
+KNN,Full,"{""n_neighbors"": 7, ""weights"": ""distance""}",0.8204337238168862,0.014314700034447014,False
+SVC,Full,"{""C"": 10, ""gamma"": ""scale""}",0.8601596090700914,1.2094393000006676,False
+RandomForest,Full,"{""max_depth"": null, ""n_estimators"": 200}",0.904195700627555,3.046805299934931,True
+Dummy,Full,"{""strategy"": ""most_frequent""}",0.0007541478129713424,0.0032673999667167664,False
+LogisticRegression,Reduced,"{""C"": 1}",0.7837594157707207,1.267568500014022,False
+KNN,Reduced,"{""n_neighbors"": 5, ""weights"": ""distance""}",0.8082569661849013,0.011793900048360229,False
+SVC,Reduced,"{""C"": 10, ""gamma"": ""scale""}",0.8560971206410125,1.075417699990794,False
+RandomForest,Reduced,"{""max_depth"": 30, ""n_estimators"": 200}",0.8998557764109992,2.4518521000863984,False

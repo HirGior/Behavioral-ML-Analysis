@@ -1,0 +1,22 @@
+Архитектура Behavioral-ML-Analysis
+
+main.py — консольное меню
+  1 -> experiment -> console (ReadConsoleInputW) -> features -> storage -> data/volunteers
+  2 -> cmu_eda -> eda_plots -> results/eda
+  3 -> preprocessing -> results/preprocessing
+  4 -> ml -> preprocessing -> Pipeline -> models и results/ml
+  5, 6 -> research_view -> сохранённые результаты / модель и тестовые строки
+  7 -> volunteers -> preprocessing, ml -> results/volunteers и models/volunteers
+  8 -> comparison -> comparison_plots, comparison_report -> results/comparison
+  9 -> artifacts -> тренировочные пороги и сохранённые прогнозы -> results/artifacts
+
+CMU CSV -> MD5 и схема -> X, y -> сеансы 1–5 / 6 / 7–8
+Train -> Pipeline.fit -> validation.predict -> выбор по Macro F1
+Train + Validation -> новый Pipeline.fit -> Test.predict -> метрики и joblib
+Сохранённые прогнозы -> сравнение, ошибки и артефакты -> таблицы, JSON, PNG, отчёты
+
+Добровольные сеансы -> реальные события нажатия и отпускания -> H/DD/UD в секундах
+-> валидная попытка -> атомарная запись CSV -> аудит полноты
+-> при готовности двух участников сеансы 1–2 / 3 -> отдельные модели и оценка
+
+  10 -> learning_curves -> вложенные подвыборки -> results/learning_curves

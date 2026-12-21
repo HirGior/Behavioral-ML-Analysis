@@ -1,0 +1,43 @@
+{
+  "rows": 20400,
+  "columns": 34,
+  "subjects": 51,
+  "session_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "subject_sessions": 408,
+  "attempts_per_subject_range": [
+    400,
+    400
+  ],
+  "attempts_per_session_range": [
+    50,
+    50
+  ],
+  "sessions_per_subject_range": [
+    8,
+    8
+  ],
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "duplicate_attempt_ids": 0,
+  "ud_values": 204000,
+  "negative_ud": 22118,
+  "rows_with_negative_ud": 11065,
+  "identity_checks": 204000,
+  "identity_violations": 0,
+  "identity_atol_s": 0.00015,
+  "max_identity_error_s": 8.881784197001252e-16,
+  "source": "https://www.cs.cmu.edu/~keystroke/",
+  "csv_url": "https://www.cs.cmu.edu/~keystroke/DSL-StrongPasswordData.csv",
+  "stage3_download_url": "https://raw.githubusercontent.com/kevinmgamboa/keystroke_dynamics/d1a3ca2df39497f3d0c1427ac7ad6e7403b429d1/DSL-StrongPasswordData.csv",
+  "md5": "470235f96568f28f9ea0da62234ec857",
+  "expected_md5": "470235f96568f28f9ea0da62234ec857"
+}

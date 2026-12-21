@@ -1,0 +1,4 @@
+split,attempts,flagged,with_long_h,with_long_dd,with_overlap,negative_ud,identity_violations,with_both,flagged_pct
+train,12750,1785,936,951,6301,11443,0,102,14.0
+validation,2550,318,235,99,1572,3379,0,16,12.470588235294118
+test,5100,702,564,171,3192,7296,0,33,13.764705882352942
